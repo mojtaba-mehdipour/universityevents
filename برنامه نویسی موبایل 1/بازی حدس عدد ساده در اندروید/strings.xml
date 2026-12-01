@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">حدس عدد</string>
+
+    <!-- متن‌های صفحه -->
+    <string name="title_game">🎲 بازی حدس عدد</string>
+    <string name="subtitle_game">یک عدد بین ۱ تا ۱۰۰ حدس بزن!</string>
+    <string name="hint_input">عدد خود را وارد کن…</string>
+    <string name="button_guess">حدس بزن!</string>
+    <string name="button_new_game">بازی جدید 🔄</string>
+    <string name="label_attempts">تعداد تلاش: %1$d</string>
+    <string name="welcome_message">منتظر اولین حدست هستم…</string>
+
+    <!-- پیام‌های بازی -->
+    <string name="msg_too_small">عدد بزرگ‌تره! ⬆️</string>
+    <string name="msg_too_big">عدد کوچک‌تره! ⬇️</string>
+    <string name="msg_win">آفرین! توی %1$d تلاش برنده شدی 🎉</string>
+    <string name="msg_empty">لطفاً یک عدد وارد کن!</string>
+    <string name="msg_invalid">فقط عدد بین ۱ تا ۱۰۰ مجازه!</string>
+</resources>
