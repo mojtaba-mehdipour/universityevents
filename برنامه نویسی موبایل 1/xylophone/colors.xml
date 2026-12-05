@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- رنگ‌های اصلی ۷ کلید (از تصویر) -->
+    <color name="key_do">#E53935</color>   <!-- قرمز -->
+    <color name="key_re">#F57C00</color>   <!-- نارنجی -->
+    <color name="key_mi">#FDD835</color>   <!-- زرد -->
+    <color name="key_fa">#43A047</color>   <!-- سبز -->
+    <color name="key_sol">#00897B</color>  <!-- سبز آبی -->
+    <color name="key_la">#1E88E5</color>   <!-- آبی -->
+    <color name="key_si">#8E24AA</color>   <!-- بنفش -->
+
+    <!-- نسخه روشن‌تر هر رنگ (وقتی کلید فشار داده می‌شود) -->
+    <color name="key_do_light">#FF8A80</color>
+    <color name="key_re_light">#FFB74D</color>
+    <color name="key_mi_light">#FFF176</color>
+    <color name="key_fa_light">#81C784</color>
+    <color name="key_sol_light">#4DB6AC</color>
+    <color name="key_la_light">#64B5F6</color>
+    <color name="key_si_light">#BA68C8</color>
+
+    <!-- رنگ‌های اسپلش -->
+    <color name="splash_bg_start">#FFEB3B</color>
+    <color name="splash_bg_end">#FF9800</color>
+    <color name="splash_title">#6A1B9A</color>
+    <color name="splash_subtitle">#C2185B</color>
+    <color name="splash_info">#212121</color>
+
+    <!-- رنگ‌های عمومی -->
+    <color name="white">#FFFFFF</color>
+    <color name="piano_bg">#FFF8E1</color>
+    <color name="text_dark">#212121</color>
+</resources>
