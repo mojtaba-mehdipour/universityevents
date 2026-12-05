@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">زیلوفون کوچک</string>
+
+    <!-- صفحه اسپلش -->
+    <string name="splash_logo">🎵 زیلوفون کوچک 🎵</string>
+    <string name="splash_subtitle">با رنگ‌ها موسیقی بساز!</string>
+    <string name="splash_loading">در حال آماده‌سازی…</string>
+    <string name="splash_designer">طراح: نام دانشجو</string>
+    <string name="splash_version">نسخه: %1$s</string>
+
+    <!-- صفحه اصلی -->
+    <string name="main_title">🎶 روی هر رنگ بزن تا صدا بده!</string>
+
+    <!-- نام نت‌ها -->
+    <string name="note_do">دو</string>
+    <string name="note_re">ره</string>
+    <string name="note_mi">می</string>
+    <string name="note_fa">فا</string>
+    <string name="note_sol">سل</string>
+    <string name="note_la">لا</string>
+    <string name="note_si">سی</string>
+</resources>
