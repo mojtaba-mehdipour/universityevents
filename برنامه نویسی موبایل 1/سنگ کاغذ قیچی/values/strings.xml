@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">سنگ کاغذ قیچی</string>
+    <string name="splash_designer">طراح: دانشجوی شما</string>
+
+    <!-- متن‌های بازی -->
+    <string name="title_game">سنگ • کاغذ • قیچی</string>
+    <string name="choose_prompt">انتخاب کن! (۱۰ ثانیه)</string>
+    <string name="rock">🪨 سنگ</string>
+    <string name="paper">📄 کاغذ</string>
+    <string name="scissors">✂️ قیچی</string>
+    <string name="you">شما</string>
+    <string name="computer">کامپیوتر</string>
+    <string name="result_placeholder">نتیجه اینجا نمایش داده می‌شود</string>
+
+    <!-- شمارنده‌ها -->
+    <string name="label_win">برد: %1$d</string>
+    <string name="label_lose">باخت: %1$d</string>
+    <string name="label_draw">مساوی: %1$d</string>
+
+    <!-- پیام‌ها -->
+    <string name="msg_win">🎉 شما بردید!</string>
+    <string name="msg_lose">😢 شما باختید!</string>
+    <string name="msg_draw">🤝 مساوی شد!</string>
+    <string name="msg_timeout">⏰ زمان تمام شد! شما باختید</string>
+</resources>
